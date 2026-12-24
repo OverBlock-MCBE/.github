@@ -35,6 +35,6 @@ You need Bedrock Edition on a phone, tablet or Windows PC.
 
 ## Behind the server
 
-The games, the menus, the 3D characters, the website and the Discord bot are made for OverBlock. The server runs on [PowerNukkitX](https://github.com/PowerNukkitX/PowerNukkitX).
+The games, the menus, the 3D characters, the website and the Discord bot are made for OverBlock.
 
 <sub>OverBlock is not affiliated with Mojang AB or Microsoft.</sub>
