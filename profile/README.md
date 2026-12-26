@@ -3,12 +3,12 @@
 </p>
 
 <p align="center">
-  <b><a href="https://overblock.net">Website</a> · <a href="https://discord.gg/dFpTx7pEHK">Discord</a> · <a href="https://overblock.net/events">Events</a> · <a href="https://overblock.net/leaderboard">Leaderboard</a></b>
+  <b><a href="https://overblock.net">Website</a> · <a href="https://discord.gg/6f6qqwKhJC">Discord</a> · <a href="https://overblock.net/events">Events</a> · <a href="https://overblock.net/leaderboard">Leaderboard</a></b>
 </p>
 
 OverBlock is a community server for Minecraft Bedrock. Every week, players meet for a night of games, alone or in teams. The rest of the time, they climb the ranks in duels.
 
-> **The server is not open yet.** Join our [Discord](https://discord.gg/dFpTx7pEHK) to follow the opening.
+> **The server is not open yet.** Join our [Discord](https://discord.gg/6f6qqwKhJC) to follow the opening.
 
 ## Events
 
